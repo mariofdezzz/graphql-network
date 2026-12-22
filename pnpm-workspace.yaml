@@ -1,6 +1,5 @@
 packages:
-  - '.'
-  - 'playground/*'
+  - 'extension'
 allowBuilds:
   esbuild: true
   vue-demi: true

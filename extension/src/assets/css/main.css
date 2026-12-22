@@ -1,0 +1,60 @@
+@import 'tailwindcss';
+@import '@nuxt/ui';
+
+html,
+body,
+#app {
+  height: 100dvh;
+  /* background-color: oklch(74.141% 0.12229 259.323); */
+}
+
+@theme static {
+  --color-custom-neutral-50: oklch(99.155% 0.0016 66.21);
+  --color-custom-neutral-100: oklch(96.115% 0.00011 271.152);
+  --color-custom-neutral-200: oklch(90.975% 0.0001 271.152);
+  /* --color-custom-neutral-300: oklch(79.8% 0.022 255.198); */
+  /* --color-custom-neutral-400: oklch(66.6% 0.039 255.457); */
+  /* --color-custom-neutral-500: oklch(54.3% 0.044 255.988); */
+  /* --color-custom-neutral-600: oklch(44.4% 0.044 256.895); */
+  --color-custom-neutral-700: oklch(48.193% 0.00005 271.152);
+  /* --color-custom-neutral-800: oklch(27.7% 0.044 260.848); */
+  --color-custom-neutral-900: oklch(27.685% 0.00003 271.152);
+  /* --color-custom-neutral-950: oklch(12.9% 0.042 264.695); */
+
+  --color-custom-primary-50: oklch(90.994% 0.04049 262.319);
+  /* --color-custom-primary-100: oklch(62.6% 0.051 156.234); */
+  /* --color-custom-primary-200: oklch(62.2% 0.091 156.073); */
+  /* --color-custom-primary-300: oklch(61.2% 0.142 154.648); */
+  --color-custom-primary-400: oklch(74.141% 0.12229 259.323);
+  --color-custom-primary-500: oklch(57.206% 0.21426 260.216);
+  /* --color-custom-primary-600: oklch(53% 0.147 149.633); */
+  /* --color-custom-primary-700: oklch(48.3% 0.133 150.067); */
+  /* --color-custom-primary-800: oklch(42.4% 0.114 150.835); */
+  /* --color-custom-primary-900: oklch(35.2% 0.093 151.812); */
+  /* --color-custom-primary-950: oklch(26.6% 0.065 152.934); */
+
+  --color-custom-error-400: oklch(66.822% 0.15469 25.368);
+  --color-custom-error-500: oklch(58.937% 0.20362 28.084);
+}
+
+:root,
+.light {
+  --ui-bg: var(--ui-color-neutral-50);
+  --ui-bg-muted: var(--ui-color-neutral-100);
+
+  --ui-text-inverted: var(--ui-color-neutral-50);
+
+  --ui-border: var(--ui-color-primary-50);
+}
+
+.dark {
+  --ui-bg: var(--ui-color-neutral-900);
+  --ui-bg-muted: var(--ui-color-neutral-800);
+  --ui-bg-inverted: var(--ui-color-neutral-50);
+
+  --ui-text-inverted: var(--ui-color-neutral-900);
+  --ui-text-highlighted: var(--ui-color-neutral-50);
+
+  --ui-border: var(--ui-color-neutral-700);
+  --ui-border-inverted: var(--ui-color-neutral-50);
+}
